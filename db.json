@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin",
+      "id": "19f0"
+    },
+    {
+      "id": "b804",
+      "data": {
+        "username": "udin",
+        "password": "udin"
+      }
+    },
+    {
+      "id": "bb77",
+      "data": {
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "id": "196c",
+      "data": {
+        "username": "",
+        "password": ""
+      }
+    }
+  ]
+}
